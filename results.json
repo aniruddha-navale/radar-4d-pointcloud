@@ -1,0 +1,19 @@
+{
+  "frames": 500,
+  "ego_rmse_ransac": 0.036550308398994424,
+  "ego_rmse_least_squares": 6.6624861740159345,
+  "dynamic_point_precision": 0.8498429515728283,
+  "dynamic_point_recall": 0.9815366289458011,
+  "object_precision": 0.8741721854304636,
+  "object_recall": 0.9424611507769844,
+  "object_recall_by_class": {
+    "car": 0.9810650887573964,
+    "cyclist": 0.9065420560747663,
+    "pedestrian": 0.7972972972972973
+  },
+  "full_velocity_resolved_fraction": 0.24866310160427807,
+  "velocity_rmse_full_2d": 1.7079820319643677,
+  "velocity_rmse_radial_only": 5.4209268015333825,
+  "runtime_ms_mean": 3.514702362006119,
+  "runtime_ms_p95": 4.086390949794349
+}
